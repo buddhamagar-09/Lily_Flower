@@ -1,0 +1,90 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+:root {
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #040102;
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+}
+
+::selection {
+  background: rgba(244, 63, 94, 0.3);
+  color: #fff1f2;
+}
+
+/* Soft cinematic halo behind the canvas */
+.scene-glow {
+  position: absolute;
+  left: 50%;
+  top: 46%;
+  width: min(92vmin, 900px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 9999px;
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(140, 23, 30, 0.24) 0%,
+      rgba(76, 14, 22, 0.12) 38%,
+      rgba(24, 4, 8, 0.03) 62%,
+      transparent 72%
+    );
+  filter: blur(46px);
+  pointer-events: none;
+  animation: glow-breathe 12s ease-in-out infinite;
+}
+
+.scene-glow--inner {
+  width: min(54vmin, 480px);
+  top: 45%;
+  background:
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(190, 42, 38, 0.16) 0%,
+      rgba(122, 26, 24, 0.09) 45%,
+      transparent 70%
+    );
+  filter: blur(30px);
+  animation-duration: 9s;
+  animation-delay: -3s;
+}
+
+@keyframes glow-breathe {
+  0%,
+  100% {
+    opacity: 0.6;
+    transform: translate(-50%, -50%) scale(1);
+  }
+  50% {
+    opacity: 0.95;
+    transform: translate(-50%, -50%) scale(1.06);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scene-glow {
+    animation: none;
+  }
+}
