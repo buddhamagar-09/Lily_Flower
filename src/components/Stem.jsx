@@ -6,7 +6,7 @@ import * as THREE from 'three'
  * so every stem can flow from the gathered base of the bouquet up to the back
  * of its flower or bud.
  */
-export default function Stem({ points, radius = 0.03, color = '#3d6b2a' }) {
+export default function Stem({ points, radius = 0.03, color = '#1b3f1d' }) {
   const geometry = useMemo(() => {
     const curve = new THREE.CatmullRomCurve3(
       points.map(([x, y, z]) => new THREE.Vector3(x, y, z)),
@@ -28,9 +28,9 @@ export default function Stem({ points, radius = 0.03, color = '#3d6b2a' }) {
         clearcoat={0.4}
         clearcoatRoughness={0.45}
         sheen={0.8}
-        sheenColor="#acd06a"
+        sheenColor="#5ea160"
         sheenRoughness={0.5}
-        emissive="#16330f"
+        emissive="#06150a"
         emissiveIntensity={0.5}
         envMapIntensity={0.85}
       />

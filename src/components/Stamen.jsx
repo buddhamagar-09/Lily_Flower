@@ -61,11 +61,11 @@ export default function Stamen({ config }) {
       <group position={[0, 0.06, 0]}>
         <mesh geometry={geometry} castShadow>
           <meshStandardMaterial
-            color={isPistil ? '#c2705d' : '#a94a3c'}
+            color={isPistil ? '#7fa9cf' : '#2f5d8a'}
             roughness={0.5}
             metalness={0.08}
-            emissive="#3a0906"
-            emissiveIntensity={0.45}
+            emissive="#041428"
+            emissiveIntensity={0.5}
           />
         </mesh>
 

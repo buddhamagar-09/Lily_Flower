@@ -45,15 +45,15 @@ export default function FlowerScene({ reducedMotion = false }) {
     >
       <CameraRig />
 
-      <fogExp2 attach="fog" args={['#040102', 0.035]} />
+      <fogExp2 attach="fog" args={['#01040a', 0.035]} />
 
-      <ambientLight intensity={0.34} color="#6a3a35" />
-      <hemisphereLight args={['#7c4a44', '#020101', 0.42]} />
+      <ambientLight intensity={0.36} color="#3b5878" />
+      <hemisphereLight args={['#4a6d8f', '#010308', 0.42]} />
 
       <directionalLight
         position={[5, 6.5, 6]}
         intensity={2.8}
-        color="#ffe0d4"
+        color="#e8f2ff"
         castShadow
         shadow-mapSize-width={2048}
         shadow-mapSize-height={2048}
@@ -68,14 +68,14 @@ export default function FlowerScene({ reducedMotion = false }) {
 
       <directionalLight
         position={[-6, 2.5, 6]}
-        intensity={1.2}
-        color="#ff5560"
+        intensity={1.3}
+        color="#4f8fe0"
       />
 
       <directionalLight
         position={[-2, 4, -7]}
-        intensity={1.35}
-        color="#ff3140"
+        intensity={1.4}
+        color="#2f6dc0"
       />
 
       <spotLight
@@ -83,7 +83,7 @@ export default function FlowerScene({ reducedMotion = false }) {
         angle={0.7}
         penumbra={1}
         intensity={38}
-        color="#ffd2a1"
+        color="#d6e8ff"
         distance={24}
         decay={2}
       />
@@ -91,21 +91,21 @@ export default function FlowerScene({ reducedMotion = false }) {
       <pointLight
         position={[-4.5, 2.2, -4]}
         intensity={30}
-        color="#6e1418"
+        color="#163f78"
         distance={18}
         decay={2}
       />
       <pointLight
         position={[4.2, 0.4, -3]}
         intensity={18}
-        color="#8f2a16"
+        color="#0d4a52"
         distance={16}
         decay={2}
       />
       <pointLight
         position={[0, 0.9, 2.3]}
-        intensity={7}
-        color="#ff6a5c"
+        intensity={8}
+        color="#4f9fff"
         distance={5}
         decay={2}
       />
@@ -113,7 +113,7 @@ export default function FlowerScene({ reducedMotion = false }) {
       <pointLight
         position={[0, -0.9, 2.6]}
         intensity={18}
-        color="#78ad48"
+        color="#2f6f3a"
         distance={7}
         decay={2}
       />
@@ -122,7 +122,7 @@ export default function FlowerScene({ reducedMotion = false }) {
         <Lightformer
           form="rect"
           intensity={1.6}
-          color="#7a1b20"
+          color="#1f4f86"
           position={[-4, 2, -3]}
           rotation={[0, Math.PI / 2, 0]}
           scale={[7, 5, 1]}
@@ -130,7 +130,7 @@ export default function FlowerScene({ reducedMotion = false }) {
         <Lightformer
           form="rect"
           intensity={1.1}
-          color="#c46a3a"
+          color="#2a6a72"
           position={[4, 0, 2]}
           rotation={[0, -Math.PI / 2, 0]}
           scale={[4, 7, 1]}
@@ -138,7 +138,7 @@ export default function FlowerScene({ reducedMotion = false }) {
         <Lightformer
           form="circle"
           intensity={1.2}
-          color="#ffcf9a"
+          color="#dbe9ff"
           position={[0, 6, 1]}
           rotation={[Math.PI / 2, 0, 0]}
           scale={[7, 7, 1]}

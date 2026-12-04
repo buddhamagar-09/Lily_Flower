@@ -34,10 +34,10 @@ export default function Particles({ count = 150, reducedMotion = false }) {
       baseY[i] = y
       phases[i] = random() * Math.PI * 2
 
-      // Warm embers: rose, amber and a few pale golden motes.
-      const hue = 0.015 + random() * 0.075
-      const lightness = 0.42 + random() * 0.32
-      color.setHSL(hue, 0.78, lightness)
+      // Cool drifting motes: azure, teal and a few pale moonlight specks.
+      const hue = 0.5 + random() * 0.13
+      const lightness = 0.42 + random() * 0.3
+      color.setHSL(hue, 0.62, lightness)
       colors[i * 3] = color.r
       colors[i * 3 + 1] = color.g
       colors[i * 3 + 2] = color.b

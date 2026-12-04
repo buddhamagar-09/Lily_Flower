@@ -1,6 +1,6 @@
-# Red Spider Lily
+# Blue Spider Lily
 
-An interactive, procedurally modelled 3D bouquet of Red Spider Lilies
+An interactive, procedurally modelled 3D bouquet of blue spider lilies
 (*Lycoris radiata*) suspended in a dark, cinematic atmosphere. Built with
 React, Three.js, React Three Fiber, Drei and Tailwind CSS.
 
@@ -35,10 +35,11 @@ bouquet. On touch devices, drag left or right.
 - Stamens are real `TubeGeometry` filaments with elongated golden anthers. A
   longer central pistil adds the characteristic spider-lily reach.
 - Stems and strap-like leaves are also swept solids, with vertex-colour
-  gradients from near-black forest green to olive and warm leaf highlights.
-- Petals use layered vertex colours (burgundy base, crimson body, scarlet and
-  coral edges) rendered with a physical, clear-coated, slightly translucent
-  material for illuminated tissue.
+  gradients from near-black forest green to deep evergreen and mossy leaf
+  highlights.
+- Petals use layered vertex colours (near-black midnight base, deep ocean blue
+  body, sapphire and azure edges) rendered with a physical, clear-coated,
+  slightly translucent material for illuminated tissue.
 - Pointer movement is sampled into normalized coordinates and eased with
   frame-rate independent damping, so horizontal motion rotates the entire
   bouquet around its vertical axis and vertical motion adds a subtle tilt.
@@ -50,7 +51,7 @@ bouquet. On touch devices, drag left or right.
 
 ```
 src/
-  App.jsx                        page layout, atmosphere and overlay
+  App.jsx                        page layout, side name, atmosphere and overlay
   components/
     FlowerScene.jsx              Canvas, camera, lights, environment
     SpiderLilyArrangement.jsx    bouquet composition and pointer interaction

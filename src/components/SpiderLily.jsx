@@ -61,18 +61,18 @@ function buildFlower(seed, petalCount = 6) {
 function FlowerHeart() {
   return (
     <group>
-      {/* Green ovary tucked behind the tepals */}
+      {/* Dark blue ovary tucked behind the tepals */}
       <mesh position={[0, -0.05, 0]} scale={[1, 0.78, 1]} castShadow>
         <sphereGeometry args={[0.15, 24, 18]} />
         <meshPhysicalMaterial
-          color="#33110c"
+          color="#071b34"
           roughness={0.45}
           metalness={0.05}
           clearcoat={0.5}
           clearcoatRoughness={0.4}
           sheen={0.6}
-          sheenColor="#7c3a24"
-          emissive="#1a0503"
+          sheenColor="#4a86c4"
+          emissive="#010a18"
           emissiveIntensity={0.35}
         />
       </mesh>
@@ -80,7 +80,7 @@ function FlowerHeart() {
       {/* Short pedicel disappearing behind the bloom */}
       <mesh position={[0, -0.36, 0]} castShadow>
         <cylinderGeometry args={[0.026, 0.038, 0.58, 10]} />
-        <meshStandardMaterial color="#315c22" roughness={0.6} metalness={0.04} />
+        <meshStandardMaterial color="#1b3d1f" roughness={0.6} metalness={0.04} />
       </mesh>
 
       {/* Small green bracts at the base of the tepals */}
@@ -99,7 +99,7 @@ function FlowerHeart() {
             castShadow
           >
             <coneGeometry args={[0.045, 0.22, 6]} />
-            <meshStandardMaterial color="#3a6528" roughness={0.62} metalness={0.03} />
+            <meshStandardMaterial color="#24502a" roughness={0.62} metalness={0.03} />
           </mesh>
         )
       })}
@@ -108,7 +108,7 @@ function FlowerHeart() {
 }
 
 /**
- * A single Red Spider Lily bloom. The head is built facing local +Y, then
+ * A single blue spider lily bloom. The head is built facing local +Y, then
  * rotated so that +Y becomes the outward-facing direction of the flower.
  */
 export default function SpiderLily({
@@ -154,11 +154,11 @@ function createBudGeometry({ length = 0.9, bend = 0.05, seed = 1 }) {
   const colors = new Float32Array((segments + 1) * sides * 3)
   const indices = []
 
-  const green = new THREE.Color('#26350e')
-  const olive = new THREE.Color('#4c3312')
-  const burgundy = new THREE.Color('#5c0d12')
-  const crimson = new THREE.Color('#9c1a20')
-  const blush = new THREE.Color('#cf5a3d')
+  const green = new THREE.Color('#0a1a0b')
+  const olive = new THREE.Color('#182d13')
+  const indigo = new THREE.Color('#071a34')
+  const blue = new THREE.Color('#103b70')
+  const azure = new THREE.Color('#2e6ca8')
   const color = new THREE.Color()
   const ridgeColor = new THREE.Color()
 
@@ -174,9 +174,9 @@ function createBudGeometry({ length = 0.9, bend = 0.05, seed = 1 }) {
     if (t < 0.42) {
       color.copy(green).lerp(olive, t / 0.42)
     } else if (t < 0.78) {
-      color.copy(olive).lerp(burgundy, (t - 0.42) / 0.36)
+      color.copy(olive).lerp(indigo, (t - 0.42) / 0.36)
     } else {
-      color.copy(burgundy).lerp(crimson, (t - 0.78) / 0.22)
+      color.copy(indigo).lerp(blue, (t - 0.78) / 0.22)
     }
 
     for (let j = 0; j < sides; j++) {
@@ -191,7 +191,7 @@ function createBudGeometry({ length = 0.9, bend = 0.05, seed = 1 }) {
 
       ridgeColor
         .copy(color)
-        .lerp(blush, Math.max(0, Math.sin(theta * 6 + phase)) * 0.18 * t)
+        .lerp(azure, Math.max(0, Math.sin(theta * 6 + phase)) * 0.18 * t)
       colors[k] = ridgeColor.r
       colors[k + 1] = ridgeColor.g
       colors[k + 2] = ridgeColor.b
@@ -249,11 +249,11 @@ export function Bud({
           clearcoat={0.5}
           clearcoatRoughness={0.4}
           sheen={0.7}
-          sheenColor="#b85a3f"
+          sheenColor="#3f7db8"
           sheenRoughness={0.5}
-          envMapIntensity={0.75}
-          emissive="#1c0505"
-          emissiveIntensity={0.3}
+          envMapIntensity={0.8}
+          emissive="#020c1c"
+          emissiveIntensity={0.4}
         />
       </mesh>
     </group>

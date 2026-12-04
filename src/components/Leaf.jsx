@@ -1,11 +1,12 @@
 import { useEffect, useMemo } from 'react'
 import * as THREE from 'three'
 
-// Deep forest green at the base rising to olive and a soft leaf highlight.
-const BASE_COLOR = new THREE.Color('#1d3a12')
-const MID_COLOR = new THREE.Color('#3d6622')
-const TIP_COLOR = new THREE.Color('#74a038')
-const EDGE_COLOR = new THREE.Color('#b4d36a')
+// Near-black forest green at the base rising to deep evergreen and a soft
+// mossy highlight along the edge.
+const BASE_COLOR = new THREE.Color('#041006')
+const MID_COLOR = new THREE.Color('#0a2310')
+const TIP_COLOR = new THREE.Color('#16441f')
+const EDGE_COLOR = new THREE.Color('#3d7a3a')
 
 /**
  * A slender, strap-like leaf. Like the petals it is a real swept solid, but
@@ -159,11 +160,11 @@ export default function Leaf({ config }) {
         clearcoat={0.45}
         clearcoatRoughness={0.4}
         sheen={0.8}
-        sheenColor="#b8dc78"
+        sheenColor="#5aa35a"
         sheenRoughness={0.5}
         envMapIntensity={0.9}
-        emissive="#152b09"
-        emissiveIntensity={0.45}
+        emissive="#03140a"
+        emissiveIntensity={0.5}
       />
     </mesh>
   )

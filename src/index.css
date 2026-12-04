@@ -21,7 +21,7 @@ body,
 body {
   margin: 0;
   overflow: hidden;
-  background-color: #040102;
+  background-color: #01040a;
 }
 
 canvas {
@@ -30,8 +30,8 @@ canvas {
 }
 
 ::selection {
-  background: rgba(244, 63, 94, 0.3);
-  color: #fff1f2;
+  background: rgba(59, 130, 246, 0.3);
+  color: #eff6ff;
 }
 
 /* Soft cinematic halo behind the canvas */
@@ -46,9 +46,9 @@ canvas {
   background:
     radial-gradient(
       circle at 50% 50%,
-      rgba(140, 23, 30, 0.24) 0%,
-      rgba(76, 14, 22, 0.12) 38%,
-      rgba(24, 4, 8, 0.03) 62%,
+      rgba(24, 64, 120, 0.24) 0%,
+      rgba(10, 34, 68, 0.12) 38%,
+      rgba(2, 10, 22, 0.03) 62%,
       transparent 72%
     );
   filter: blur(46px);
@@ -62,8 +62,8 @@ canvas {
   background:
     radial-gradient(
       circle at 50% 50%,
-      rgba(190, 42, 38, 0.16) 0%,
-      rgba(122, 26, 24, 0.09) 45%,
+      rgba(36, 104, 180, 0.16) 0%,
+      rgba(16, 58, 112, 0.09) 45%,
       transparent 70%
     );
   filter: blur(30px);

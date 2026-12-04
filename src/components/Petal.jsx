@@ -1,13 +1,13 @@
 import { useEffect, useMemo } from 'react'
 import * as THREE from 'three'
 
-// A red spider lily tepal: near-black burgundy at the claw, deep crimson
-// through the body, scarlet towards the tip and a warm coral edge.
-const BASE_COLOR = new THREE.Color('#2b0308')
-const MID_COLOR = new THREE.Color('#8a0711')
-const SCARLET_COLOR = new THREE.Color('#d8141f')
-const TIP_COLOR = new THREE.Color('#f3262c')
-const EDGE_COLOR = new THREE.Color('#ff5f57')
+// A blue spider lily tepal: near-black midnight at the claw, deep ocean blue
+// through the body, sapphire towards the tip and a pale azure edge.
+const BASE_COLOR = new THREE.Color('#02050f')
+const MID_COLOR = new THREE.Color('#061a3a')
+const BODY_COLOR = new THREE.Color('#0b2f66')
+const TIP_COLOR = new THREE.Color('#17559c')
+const EDGE_COLOR = new THREE.Color('#4b97e0')
 
 /**
  * Builds a solid, ribbon-shaped petal by sweeping an elliptical cross-section
@@ -102,9 +102,9 @@ function createPetalGeometry({
     if (t < 0.34) {
       color.copy(BASE_COLOR).lerp(MID_COLOR, t / 0.34)
     } else if (t < 0.66) {
-      color.copy(MID_COLOR).lerp(SCARLET_COLOR, (t - 0.34) / 0.32)
+      color.copy(MID_COLOR).lerp(BODY_COLOR, (t - 0.34) / 0.32)
     } else if (t < 0.92) {
-      color.copy(SCARLET_COLOR).lerp(TIP_COLOR, (t - 0.66) / 0.26)
+      color.copy(BODY_COLOR).lerp(TIP_COLOR, (t - 0.66) / 0.26)
     } else {
       color.copy(TIP_COLOR).lerp(EDGE_COLOR, (t - 0.92) / 0.08)
     }
@@ -176,17 +176,17 @@ export default function Petal({ config }) {
             clearcoat={0.65}
             clearcoatRoughness={0.28}
             sheen={1}
-            sheenColor="#ff4f4f"
+            sheenColor="#4f94e6"
             sheenRoughness={0.5}
-            iridescence={0.08}
+            iridescence={0.12}
             iridescenceIOR={1.25}
-            transmission={0.1}
+            transmission={0.12}
             thickness={0.55}
-            attenuationColor="#7a0710"
+            attenuationColor="#041a3d"
             attenuationDistance={1.8}
-            envMapIntensity={0.9}
-            emissive="#420409"
-            emissiveIntensity={0.42}
+            envMapIntensity={0.95}
+            emissive="#02152f"
+            emissiveIntensity={0.55}
           />
         </mesh>
       </group>

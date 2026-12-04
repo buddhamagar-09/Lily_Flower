@@ -36,7 +36,7 @@ const FLOWERS = [
 
 const STEMS = [
   {
-    color: '#3f6b2a',
+    color: '#1b3f1d',
     radius: 0.036,
     points: [
       [-0.16, -3.25, -0.36],
@@ -47,7 +47,7 @@ const STEMS = [
     ],
   },
   {
-    color: '#38632a',
+    color: '#17381a',
     radius: 0.032,
     points: [
       [-0.1, -3.25, -0.36],
@@ -58,7 +58,7 @@ const STEMS = [
     ],
   },
   {
-    color: '#37652a',
+    color: '#153317',
     radius: 0.032,
     points: [
       [-0.06, -3.25, -0.36],
@@ -69,7 +69,7 @@ const STEMS = [
     ],
   },
   {
-    color: '#4a7a30',
+    color: '#1d4420',
     radius: 0.023,
     points: [
       [0, -3.25, -0.38],
@@ -80,7 +80,7 @@ const STEMS = [
     ],
   },
   {
-    color: '#3f6f2b',
+    color: '#1a3f1d',
     radius: 0.021,
     points: [
       [-0.06, -3.25, -0.36],
