@@ -14,6 +14,18 @@ npm run dev
 Open the printed local URL and move your cursor horizontally to rotate the
 bouquet. On touch devices, drag left or right.
 
+## Deploy
+
+Every push to `main` builds and deploys the site to GitHub Pages through the
+workflow in `.github/workflows/deploy.yml`.
+
+The published site is served at:
+`https://buddhamagar-09.github.io/Lily_Flower/`
+
+In the repository settings, GitHub Pages should use **GitHub Actions** as its
+source. If Pages is not enabled yet, the deployment workflow enables it
+automatically on its first run.
+
 ## Scripts
 
 - `npm run dev` - start the Vite dev server
